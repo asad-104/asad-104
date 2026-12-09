@@ -83,26 +83,26 @@ When a simple baseline beats my system, I report it and find out why.
 <tr>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,tensorflow&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ctensorflow&theme=dark">
   <img src="https://skillicons.dev/icons?i=python,tensorflow&theme=light" width="104" height="48" alt="Python, TensorFlow">
 </picture>
 <br><sub>RAG · LLM evaluation · AI agents</sub>
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,postgres&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres&theme=dark">
   <img src="https://skillicons.dev/icons?i=fastapi,postgres&theme=light" width="104" height="48" alt="FastAPI, PostgreSQL">
 </picture>
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs&theme=dark">
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs&theme=light" width="160" height="48" alt="TypeScript, React, Next.js">
 </picture>
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit&theme=dark">
   <img src="https://skillicons.dev/icons?i=docker,git&theme=light" width="104" height="48" alt="Docker, Git">
 </picture>
 </td>
