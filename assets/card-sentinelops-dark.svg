@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">SentinelOps project card</title><desc id="d">SentinelOps: Tool-calling LLM agent + evaluation harness. 44/60 vs 33/60 A single LLM call beat the agent (p = 0.027). 60 pre-registered synthetic scenarios. Diagnosed cause: the agent skipped change records. Built with Python, Tool calling, Evaluation, Streamlit.</desc>
+
+<rect x="1" y="1" width="478" height="318" rx="14" fill="#0D1117" stroke="#30363D"/>
+<rect x="1" y="1" width="6" height="318" rx="3" fill="#2DD4BF"/>
+<text x="24" y="40" font-size="13" font-weight="600" letter-spacing="1.4" fill="#2DD4BF">LLM AGENTS · EVALUATION</text>
+<text x="456" y="40" font-size="14" text-anchor="end" fill="#9198A1">View repo ↗</text>
+<text x="24" y="78" font-size="28" font-weight="700" fill="#E6EDF3">SentinelOps</text>
+<text x="24" y="106" font-size="16" fill="#9198A1">Tool-calling LLM agent + evaluation harness</text>
+<text x="24" y="170" font-size="50" font-weight="700" fill="#2DD4BF">44/60 vs 33/60</text>
+<text x="24" y="200" font-size="16" font-weight="600" fill="#E6EDF3">A single LLM call beat the agent (p = 0.027)</text>
+<text x="24" y="225" font-size="15" fill="#9198A1">60 pre-registered synthetic scenarios</text>
+<text x="24" y="248" font-size="15" fill="#9198A1">Diagnosed cause: the agent skipped change records</text>
+<rect x="24" y="270" width="76" height="28" rx="14" fill="#134E4A"/><text x="62.0" y="289" font-size="14" text-anchor="middle" fill="#E6EDF3">Python</text><rect x="108" y="270" width="124" height="28" rx="14" fill="#134E4A"/><text x="170.0" y="289" font-size="14" text-anchor="middle" fill="#E6EDF3">Tool calling</text><rect x="240" y="270" width="108" height="28" rx="14" fill="#134E4A"/><text x="294.0" y="289" font-size="14" text-anchor="middle" fill="#E6EDF3">Evaluation</text><rect x="356" y="270" width="100" height="28" rx="14" fill="#134E4A"/><text x="406.0" y="289" font-size="14" text-anchor="middle" fill="#E6EDF3">Streamlit</text>
+
+</svg>
