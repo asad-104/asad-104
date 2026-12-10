@@ -90,20 +90,20 @@ When a simple baseline beats my system, I report it and find out why.
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres&theme=dark">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres&theme=light" width="104" height="48" alt="FastAPI, PostgreSQL">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Csupabase&perline=2&theme=dark">
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase&perline=2&theme=light" width="104" height="104" alt="FastAPI, PostgreSQL, Supabase">
 </picture>
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs&theme=light" width="160" height="48" alt="TypeScript, React, Next.js">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Ctailwind&perline=2&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&perline=2&theme=light" width="104" height="104" alt="TypeScript, React, Next.js, Tailwind CSS">
 </picture>
 </td>
 <td valign="top">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit&theme=dark">
-  <img src="https://skillicons.dev/icons?i=docker,git&theme=light" width="104" height="48" alt="Docker, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cvercel&perline=2&theme=dark">
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,vercel&perline=2&theme=light" width="104" height="104" alt="Docker, Git, GitHub Actions, Vercel">
 </picture>
 </td>
 </tr>
